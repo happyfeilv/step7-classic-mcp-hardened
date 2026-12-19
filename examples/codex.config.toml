@@ -1,0 +1,8 @@
+# Add this block to: %USERPROFILE%\.codex\config.toml
+# (or run: uv run step7-mcp-setup --client codex)
+
+[mcp_servers.step7-classic]
+command = "C:/path/to/step7-classic-mcp/.venv/Scripts/step7-classic-mcp.exe"
+args = []
+startup_timeout_sec = 30
+tool_timeout_sec = 300

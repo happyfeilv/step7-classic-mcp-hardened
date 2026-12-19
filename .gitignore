@@ -1,0 +1,45 @@
+# Python & virtual environments
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# IDEs & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Siemens STEP 7 Classic projects, exports, backups & customer drawings
+# (Prevent accidentally committing proprietary PLC programs or wiring PDFs)
+*.s7p
+*.s7l
+*.sdf
+*.seq
+*.awl
+*.stl
+*.scl
+*.pdf
+backups/
+exports/
+tmp/
+*.log

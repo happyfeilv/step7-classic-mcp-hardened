@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "step7-classic": {
+      "command": "C:\\path\\to\\step7-classic-mcp\\.venv\\Scripts\\step7-classic-mcp.exe",
+      "args": []
+    }
+  }
+}

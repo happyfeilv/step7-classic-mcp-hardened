@@ -1,0 +1,35 @@
+[project]
+name = "step7-classic-mcp-hardened"
+version = "0.2.0"
+description = "MCP server for Siemens STEP 7 Classic (SIMATIC Manager v5.x) to read PLC blocks (OB/FB/FC/DB) and tags, and rename tags from PDF wiring diagrams."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.2.0",
+    "pydantic>=2.7.0",
+    "pymupdf>=1.24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+win32 = [
+    "pywin32>=306; sys_platform == 'win32'",
+]
+
+[project.scripts]
+step7-classic-mcp = "step7_mcp.server:main"
+step7-mcp-setup = "step7_mcp.setup_clients:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/step7_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
